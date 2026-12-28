@@ -1,8 +1,17 @@
 {
     "name": "n8n-nodes-wikijs",
     "version": "0.1.0",
-    "description": "Single-page CRUD operations for the Wiki.js 3 REST API in n8n",
+    "description": "Wiki.js 3 REST API integration for n8n with page, asset, and folder operations",
     "license": "MIT",
+    "homepage": "https://github.com/boazlai/n8n-nodes-wikijs",
+    "author": {
+        "name": "boazlai",
+        "email": "202293833+boazlai@users.noreply.github.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/boazlai/n8n-nodes-wikijs.git"
+    },
     "keywords": [
         "n8n-community-node-package"
     ],
